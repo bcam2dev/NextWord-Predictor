@@ -2,7 +2,17 @@
 
 A deep learning web application that predicts upcoming words in real time using a **2-layer Stacked Long Short-Term Memory (LSTM)** neural network built with TensorFlow and Keras.
 
+## 📸 Demo & Results
 
+### Interactive Streamlit UI
+![ContextFlow Streamlit UI 1](assets/ui2.png)
+
+![ContextFlow Streamlit UI 2](assets/ui1.png)
+
+### Model Training & Evaluation
+| Training & Validation Curves | Model Evaluation & Sample Outputs |
+| :---: | :---: |
+| ![Training Curves](assets/result1.jpg) | ![Evaluation Output](assets/result2.jpg) |
 
 ## ✨ Key Features
 - **Multi-Word Sequence Generation:** Predicts 1 to 10 consecutive words from any user-provided starting phrase.
