@@ -2,6 +2,12 @@
 
 A deep learning web application that predicts upcoming words in real time using a **2-layer Stacked Long Short-Term Memory (LSTM)** neural network built with TensorFlow and Keras.
 
+
+
+
+> **🚀 Live App:** [https://nextword-predictor-a2z.streamlit.app](https://nextword-predictor-a2z.streamlit.app)
+
+
 ## 📸 Demo & Results
 
 ### Interactive Streamlit UI
