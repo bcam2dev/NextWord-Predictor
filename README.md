@@ -1,13 +1,13 @@
-# ✍️ ContextFlow: Next-Word Predictor
+# ✍️ Next-Word Predictor
 
 A deep learning web application that predicts upcoming words in real time using a **2-layer Stacked Long Short-Term Memory (LSTM)** neural network built with TensorFlow and Keras.
 
 ## 📸 Demo & Results
 
 ### Interactive Streamlit UI
-![ContextFlow Streamlit UI 1](assets/ui2.png)
+![ContextFlow Streamlit UI 1](assets/ui1.png)
 
-![ContextFlow Streamlit UI 2](assets/ui1.png)
+![ContextFlow Streamlit UI 2](assets/ui2.png)
 
 ### Model Training & Evaluation
 | Training & Validation Curves | Model Evaluation & Sample Outputs |
