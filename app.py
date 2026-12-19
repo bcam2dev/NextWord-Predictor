@@ -174,6 +174,7 @@ st.markdown("""
     Built by <b>Dev Kumar</b> • 
     <a href="https://github.com/bcam2dev" target="_blank" style="color: #FF4B4B; text-decoration: none;">GitHub</a> • 
     <a href="mailto:bcam2dev@gmail.com" style="color: #FF4B4B; text-decoration: none;">Email</a><br>
-    © 2026 Dev Kumar • Licensed under the MIT License
+    © 2026 Dev Kumar • Licensed under the 
+    <a href="https://github.com/bcam2dev/NextWord-Predictor?tab=MIT-1-ov-file" target="_blank" style="color: #FF4B4B; text-decoration: none;">MIT License</a>
 </div>
 """, unsafe_allow_html=True)
