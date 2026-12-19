@@ -2,7 +2,4 @@ streamlit
 tensorflow
 keras==3.13.2
 numpy<2
-pandas
-seaborn
-matplotlib
-scikit-learn
+
