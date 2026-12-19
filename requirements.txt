@@ -1,7 +1,7 @@
 streamlit
 tensorflow
 keras==3.13.2
-numpy
+numpy<2
 pandas
 seaborn
 matplotlib
