@@ -1,0 +1,8 @@
+streamlit
+tensorflow
+keras==3.13.2
+numpy
+pandas
+seaborn
+matplotlib
+scikit-learn
