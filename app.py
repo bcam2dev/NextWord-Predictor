@@ -2,7 +2,7 @@ import os
 import pickle
 import numpy as np
 import streamlit as st
-from keras.utils import pad_sequences
+from tensorflow.keras.utils import pad_sequences
 import tensorflow as tf
 
 # 1. Page configuration
