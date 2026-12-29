@@ -2,8 +2,10 @@ import os
 import pickle
 import numpy as np
 import streamlit as st
-from tensorflow.keras.utils import pad_sequences
-from tensorflow.keras.models import load_model
+import tensorflow as tf
+import keras
+from keras.utils import pad_sequences
+
 import tensorflow as tf
 
 # 1. Page configuration
@@ -43,7 +45,7 @@ def load_assets():
     model_path = os.path.join(base_dir, "models", "best_next_word_model.keras")
     tokenizer_path = os.path.join(base_dir, "models", "tokenizer.pkl")
 
-    model = tf.keras.models.load_model(model_path, compile=False)
+    model = keras.models.load_model(model_path, compile=False)
     with open(tokenizer_path, "rb") as f:
         tokenizer = pickle.load(f)
     return model, tokenizer
